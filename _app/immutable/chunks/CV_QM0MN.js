@@ -1,0 +1,1 @@
+import{D as e,V as t,Y as n,Z as r,ot as i,y as a,z as o}from"./DEvJQL5M.js";var s=t(`<meta name="theme-color" media="(prefers-color-scheme: light)"/> <meta name="theme-color" media="(prefers-color-scheme: dark)"/>`,1);function c(t,c){e(`3los1k`,e=>{var t=s(),l=n(t),u=r(l,2);i(()=>{a(l,`content`,c.light),a(u,`content`,c.dark)}),o(e,t)})}export{c as t};
