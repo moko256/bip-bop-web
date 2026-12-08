@@ -48,6 +48,7 @@ describe('videoOutputFormat', () => {
 			'ac3',
 			'eac3',
 			'dts',
+			'truehd',
 			'pcm-s16',
 			'pcm-s16be',
 			'pcm-s24',
