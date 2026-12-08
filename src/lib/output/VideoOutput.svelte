@@ -92,22 +92,26 @@
 		type="submit"
 		class="action"
 		disabled={pending || downloadUrl !== null || !run.encodeCheck.encodable}
-		aria-busy={run.encodeCheck.checking ? 'true' : undefined}>{m.generate()}</button
+		aria-busy={run.encodeCheck.checking ? 'true' : undefined}
 	>
+		{m.generate()}
+	</button>
 	{#if !run.encodeCheck.checking && !run.encodeCheck.encodable}
 		<p class="encode-error" role="alert">{m.error_encode_unsupported()}</p>
 	{/if}
-	<button type="button" class="action outline" disabled={!pending} onclick={() => run.stop()}
-		>{m.stop()}</button
-	>
+	<button type="button" class="action outline" disabled={!pending} onclick={() => run.stop()}>
+		{m.stop()}
+	</button>
 	<button
 		type="button"
 		class="action"
 		disabled={downloadUrl === null}
 		onclick={() => {
 			if (downloadUrl) run.save(downloadUrl);
-		}}>{m.download()}</button
+		}}
 	>
+		{m.download()}
+	</button>
 {/snippet}
 
 {#snippet media()}
